@@ -16,7 +16,7 @@ Interacting with tlmgr, the TeX Live package manager.
 | Options Id | Description | Type | Default Value |
 |-----|-----|-----|-----|
 | packages | Space-seperated string of packages to install. | string | - |
-| upgradePackages | Upgrade installed packages, this also upgrades 'tlmgr' automatically. | boolean | false |
+| upgradePackages | Upgrade installed packages. 'tlmgr' will be updated nevertheless. | boolean | false |
 | mirror | Mirror to use for tlmgr. | string | - |
 
 
