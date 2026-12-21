@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/devcontainers/spec/refs/heads/main/schemas/devContainer.schema.json",
     "name": "devcontainer",
-    "image": "mcr.microsoft.com/devcontainers/javascript-node:5.0.2-26-trixie",
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:5.2.7-26-trixie",
     "features": {
         "ghcr.io/devcontainers/features/docker-in-docker:4": {
             "moby": false
