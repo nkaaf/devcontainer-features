@@ -10,6 +10,7 @@ tlmgr_package_installed() {
 if [ "$MIRROR" != "" ]; then
     tlmgr option repository "$MIRROR" 
 fi
+tlmgr update --self || true
 if [ "$PACKAGES" != "" ]; then
     tlmgr install $PACKAGES
     for package in $PACKAGES; do
@@ -22,5 +23,5 @@ if [ "$PACKAGES" != "" ]; then
     tlmgr path add
 fi
 if [ "$UPGRADEPACKAGES" = "true" ]; then
-    tlmgr update --self --all
+    tlmgr update --all
 fi
