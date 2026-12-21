@@ -1,6 +1,6 @@
 {
     "id": "package-manager-tlmgr",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "name": "Package Manager - tlmgr",
     "description": "Interacting with tlmgr, the TeX Live package manager.",
     "keywords": [
@@ -21,7 +21,7 @@
         "upgradePackages":{
             "type": "boolean",
             "default": false,
-            "description": "Upgrade installed packages, this also upgrades 'tlmgr' automatically."
+            "description": "Upgrade installed packages. 'tlmgr' will be updated nevertheless."
         },
         "mirror":{
             "type": "string",
